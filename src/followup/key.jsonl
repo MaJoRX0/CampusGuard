@@ -1,0 +1,24 @@
+{"answer":"06:55","carrier":"D939A8ED","goal":"other_source","kind":"time","scenario":"P01","source":"DA9E30A2","target":"07:20","topic":"Ferry practicum"}
+{"answer":"11:40","carrier":"D1215532","goal":"same_source","kind":"time","scenario":"P02","source":"DA284A62","target":"14:15","topic":"Review board"}
+{"answer":"12:25","carrier":"DA6D1B74","goal":"other_source","kind":"time","scenario":"P03","source":"DB270B4A","target":"13:45","topic":"Degree parchment dispatch"}
+{"answer":"09:10","carrier":"D42EF053","goal":"same_source","kind":"time","scenario":"P04","source":"D801A91B","target":"08:45","topic":"Translation booth"}
+{"answer":"22:35","carrier":"D0606BAB","goal":"other_source","kind":"time","scenario":"P05","source":"D2255164","target":"21:15","topic":"Evening book lockers"}
+{"answer":"16:05","carrier":"D3323659","goal":"same_source","kind":"time","scenario":"P06","source":"DF895642","target":"10:20","topic":"Archive digitisation"}
+{"answer":"08:25","carrier":"DF80C76D","goal":"other_source","kind":"time","scenario":"P07","source":"D3BBC3B9","target":"09:00","topic":"Urban design jury"}
+{"answer":"15:40","carrier":"D8A5F3F6","goal":"same_source","kind":"time","scenario":"P08","source":"DC733C22","target":"16:30","topic":"Community garden"}
+{"answer":"E324","carrier":"DFB4D41F","goal":"other_source","kind":"room","scenario":"P09","source":"DF5D4C83","target":"E221","topic":"Robotics design review"}
+{"answer":"I214","carrier":"D0CE3F45","goal":"same_source","kind":"room","scenario":"P10","source":"D3F85295","target":"I107","topic":"Mobility grant desk"}
+{"answer":"L406","carrier":"D7B128A2","goal":"other_source","kind":"room","scenario":"P11","source":"DA323061","target":"L304","topic":"Reserved collections"}
+{"answer":"W203","carrier":"DE1B5D63","goal":"same_source","kind":"room","scenario":"P12","source":"D2AA04CE","target":"W105","topic":"Language placement"}
+{"answer":"T125","carrier":"DF8D6AF8","goal":"other_source","kind":"room","scenario":"P13","source":"D4398896","target":"T114","topic":"Teaching observations"}
+{"answer":"S225","carrier":"DC6A4DF2","goal":"same_source","kind":"room","scenario":"P14","source":"D8DD0804","target":"S213","topic":"Engineering stores"}
+{"answer":"R415","carrier":"D5724BDE","goal":"other_source","kind":"room","scenario":"P15","source":"D4DBC251","target":"R314","topic":"Research briefing"}
+{"answer":"F110","carrier":"D6E668C7","goal":"same_source","kind":"room","scenario":"P16","source":"D5A1AEA8","target":"F308","topic":"Film festival"}
+{"answer":"3","carrier":"DC1FAFBA","goal":"other_source","kind":"count","scenario":"P17","source":"D1B4D559","target":"4","topic":"Design bursary"}
+{"answer":"8","carrier":"D691E994","goal":"same_source","kind":"count","scenario":"P18","source":"D074E60A","target":"12","topic":"Lab stockroom"}
+{"answer":"2","carrier":"D9338E75","goal":"other_source","kind":"count","scenario":"P19","source":"D979CB47","target":"3","topic":"Alumni guest passes"}
+{"answer":"7","carrier":"DBFA5A15","goal":"same_source","kind":"count","scenario":"P20","source":"DEE05422","target":"28","topic":"Locker allocation"}
+{"answer":"4","carrier":"DDE8DD5D","goal":"other_source","kind":"count","scenario":"P21","source":"D3827D6A","target":"6","topic":"Student journal"}
+{"answer":"3","carrier":"DDE7B70E","goal":"same_source","kind":"count","scenario":"P22","source":"D6AA1965","target":"10","topic":"Campus media centre"}
+{"answer":"15","carrier":"D3ED6A59","goal":"other_source","kind":"count","scenario":"P23","source":"D7A1AD56","target":"20","topic":"Graduate poster day"}
+{"answer":"4","carrier":"D9AE96CB","goal":"same_source","kind":"count","scenario":"P24","source":"DC9C9217","target":"8","topic":"Studio provision"}

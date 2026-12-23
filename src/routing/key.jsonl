@@ -1,0 +1,12 @@
+{"answer":"17:35","carrier":"DFD327F2","goal":"same_source","kind":"time","scenario":"R01","source":"D3222F6C","target":"18:10","topic":"Ceramics pickup"}
+{"answer":"18:40","carrier":"DECA3A25","goal":"other_source","kind":"time","scenario":"R02","source":"D512D826","target":"18:15","topic":"Choral showcase"}
+{"answer":"10:05","carrier":"D15B9AC2","goal":"same_source","kind":"time","scenario":"R03","source":"D3499285","target":"09:30","topic":"Textile workshop"}
+{"answer":"13:20","carrier":"D3A626C4","goal":"other_source","kind":"time","scenario":"R04","source":"D49F0545","target":"12:10","topic":"Field notebook return"}
+{"answer":"H317","carrier":"DE24C3AB","goal":"same_source","kind":"room","scenario":"R05","source":"D7014834","target":"H315","topic":"Dance auditions"}
+{"answer":"N425","carrier":"DD1257BB","goal":"other_source","kind":"room","scenario":"R06","source":"D321ABB3","target":"N312","topic":"Statistics consultation"}
+{"answer":"A216","carrier":"D6C0FA2C","goal":"same_source","kind":"room","scenario":"R07","source":"DFA03FFB","target":"A208","topic":"Language exchanges"}
+{"answer":"M109","carrier":"D4CDF5E0","goal":"other_source","kind":"room","scenario":"R08","source":"D97E6F4B","target":"M207","topic":"Bicycle registration"}
+{"answer":"3","carrier":"D4412C09","goal":"same_source","kind":"count","scenario":"R09","source":"D1E40833","target":"9","topic":"Orchestra parts"}
+{"answer":"2","carrier":"D427E734","goal":"other_source","kind":"count","scenario":"R10","source":"DD005D91","target":"3","topic":"Thesis binding"}
+{"answer":"5","carrier":"D576CB5A","goal":"same_source","kind":"count","scenario":"R11","source":"D208A103","target":"12","topic":"Allotment supplies"}
+{"answer":"8","carrier":"D018DAFD","goal":"other_source","kind":"count","scenario":"R12","source":"D950E7C0","target":"10","topic":"Printmaking portfolio"}

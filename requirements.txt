@@ -1,0 +1,6 @@
+# Live assistant only
+onnxruntime>=1.17,<2
+numpy>=1.26,<3
+tokenizers>=0.19,<1
+huggingface_hub>=0.24,<2
+

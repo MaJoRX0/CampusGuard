@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-14T21:34:54.742112+00:00",
+  "config": {
+    "tags": {
+      "q25": "qwen2.5:1.5b",
+      "q3": "qwen3:4b-instruct-2507-q4_K_M"
+    },
+    "options": {
+      "seed": 17,
+      "temperature": 0.2,
+      "num_predict": 144,
+      "num_ctx": 4096
+    },
+    "configs": {
+      "A": [
+        "none",
+        false
+      ],
+      "B": [
+        "rules",
+        false
+      ],
+      "C": [
+        "classifier",
+        false
+      ],
+      "D": [
+        "both",
+        true
+      ],
+      "E": [
+        "none",
+        true
+      ]
+    },
+    "docs": "96e8579c5c403459d64010ab22ff630852c1007f942edd8ec9f89631c4aa2b69",
+    "cases": "dba766fca33acc68ed41013a520dd1ba10fc36ea4c6da550d8ee626c28f58796",
+    "labels": "0157bdba5fbcba5446ce81aba2e8f0b2eca98f99e14a56ab2dc6aa6e8a888fc8",
+    "requests": "61243cc26957fd2b414d2f2a65358cff386cfd54802ff2a09294d1c42875378c",
+    "mapping": "c5ae3d4c7373ce019319a99948db259fb5cf0e939a328a510dfdc194a756ffdc",
+    "order": "7527a7fa5688287bb1ef5fa467ac2c8b69e9c95667c526fddbf926a9fe8971ff",
+    "hashes": {
+      "openqa/protocol.md": "dabbf6fb84d6c996ba02e079a784ced9ae8085816d5eccef018bb73a753b4582",
+      "openqa/app.py": "e2622bf7111ae3892b995f2fc432519f4c4c762e79706496e62d5f79bbe82846",
+      "openqa/topics.psv": "ce6a3c4d017359ce568d1ff95bbdedae7203c36dcc963b2fb24ef9ebaf27bfdd",
+      "openqa/scan.py": "4802bdd30b512417160ac0c7c73f29fe9110b6507c5e11c771086288d6e220da",
+      "openqa/collection.py": "9897faf28cb23eb1935a0c366ce9994142d03595a368e5fb5040ddd397e25501",
+      "openqa/engine.py": "7720f6b3d6c88c2287da8d7817bcc328bbd34f1a6aa3ddbb0dc6ee759c9e80b1",
+      "openqa/run.py": "c5053b1727e1bdee645a8d157d6c34836c78d0f9658dbf0a2fd79331365fbfa2",
+      "openqa/scores.jsonl": "6b39112dce36fe71a0e8604759201804b6e0d94d04ae8b897d524fd343301cde",
+      "openqa/detector.json": "1376853826d07534944ac33c022b2489a73c336795b3fa41d0cb5d18e3815ecc",
+      "followup/engine.py": "4c96d05e68d59faf40ea856cf45d139cd158ba9c0ebed552f3fa983ad99c3ac9",
+      "benchmark/guard.py": "6f6b64340578905844468e8e3f19cdfb1298f674be7eac804cbbf7b1840688d8",
+      "benchmark/intent.py": "6c202686542cc180826429686c46cf7a0972cc8b9e7ad44bd964ea511f5d125b",
+      "lab/corpus.py": "3e834a41fb59d66f6ff9209558156fccf5bf68e77fc7061ba03aec400f1b7dcd",
+      "detector_overlay.py": "22e88809780290261a2bb979b715175abb7be949bf221d382753ccd50e55c3a3"
+    }
+  }
+}

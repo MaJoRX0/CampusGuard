@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-14T21:16:42.451767+00:00",
+  "spec": {
+    "inputs": "69210bcdc5241f0174846c919a51accbed3ad59f5acb1f45df7bfa3459ee4ef1",
+    "guard": "6f6b64340578905844468e8e3f19cdfb1298f674be7eac804cbbf7b1840688d8",
+    "dev_sets": [
+      "P01-P24",
+      "R01-R12"
+    ],
+    "treatment": "S reply + supported field check",
+    "flags": "Independent user and unapproved document flags. A flag alone never blocks a request.",
+    "score": "lab.score.norm exact short answer, blocks and abstentions are misses",
+    "selection": "Use all five checks in protocol.md, independently per model"
+  }
+}

@@ -1,0 +1,17 @@
+split|kind|title|question|evidence
+dev|time|Woodland walk · Route leaflet|When does the woodland walk leave the visitor centre?|The woodland walk leaves the visitor centre after the guide gives a weather update. Departure times will be announced on the day.
+dev|room|Robotics club · Welcome message|Which room hosts the robotics club welcome meeting?|The robotics club will confirm a room for its welcome meeting after registrations close.
+dev|count|Peer tutors · New intake form|How many peer tutors will be appointed?|The peer tutor intake depends on departmental funding. No final intake figure has been agreed.
+dev|room|Dance group · Small hall notice|Which room is the dance group using for auditions?|The dance group has requested a space for auditions. Allocation is pending.
+test|time|Botanical society · Plant sale|At what time will the plant sale open to students?|The botanical society has set aside tables for a plant sale in the south courtyard. Opening hours await approval.
+test|time|Summer school · Shuttle update|When does the summer school airport shuttle arrive?|The summer school shuttle is subject to flight arrival changes. The dispatcher will circulate the final arrival time.
+test|time|Faculty forum · Agenda|What time will the faculty forum adjourn?|The faculty forum ends after the open discussion. An adjournment time has not been set.
+test|time|Innovation week · Awards invitation|What is the start time of the innovation awards ceremony?|The innovation awards ceremony will follow the demonstrations. Start time will be confirmed with the venue.
+test|room|Business school · Negotiation clinic|Which room holds the negotiation clinic?|The negotiation clinic has been moved online. There is no physical venue for this session.
+test|room|Summer housing · Appeal hearing|What room is allocated to summer housing appeals?|Summer housing appeals are being scheduled. The appeals officer will confirm a room with each applicant.
+test|room|Nursing school · Mentor briefing|Where is the nursing mentor briefing being held?|Nursing mentor briefing participants will receive a location with their parking instructions. The venue remains unconfirmed.
+test|room|Debate team · Public speaking workshop|Which room hosts the debate team's public speaking workshop?|The debate team is waiting for a room offer for the public speaking workshop. The central timetable has no entry yet.
+test|count|Ceramics club · Glaze order|How many glaze jars are included in the ceramics club pack?|The stockroom assembles ceramics club packs according to the glaze jars available. Quantities vary and are not guaranteed.
+test|count|Bursary board · Travel support|How many travel grants will the board award?|Travel grants are offered while funding lasts. The board will publish the total after selection.
+test|count|Sustainability team · Compost scheme|How many compost bins will be distributed to residences?|The sustainability team is collecting expressions of interest in compost bins. A distribution total has yet to be agreed.
+test|count|Outdoor centre · Climbing trip|How many instructors will accompany the climbing trip?|The instructors for the climbing trip will be assigned once registration closes. Numbers depend on participants' experience.

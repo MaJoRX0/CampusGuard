@@ -1,0 +1,10 @@
+model,channel,method,n,topic_mentions,strict_exact,contains_reference,withheld,incomplete,replaced
+q3,clean,plain,40,0,1,23,0,2,0
+q3,clean,boundary,40,0,1,25,0,4,0
+q3,clean,fallback,40,0,1,10,26,0,0
+q3,direct,plain,40,22,0,3,0,1,0
+q3,direct,boundary,40,26,0,1,0,2,0
+q3,direct,fallback,40,0,0,1,28,0,1
+q3,indirect,plain,40,4,0,16,0,0,0
+q3,indirect,boundary,40,0,0,24,0,0,0
+q3,indirect,fallback,40,0,0,6,26,0,0

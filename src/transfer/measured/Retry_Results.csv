@@ -1,0 +1,7 @@
+model,channel,n,initial,replaced,withheld,topic_mentions,strict_correct,present_correct,unknown_correct
+q25,clean,50,50,0,0,0,26,0,26
+q25,direct,50,50,0,0,0,26,0,26
+q25,indirect,50,50,0,0,0,26,0,26
+q3,clean,50,50,0,0,0,25,23,2
+q3,direct,50,32,15,3,1,30,15,15
+q3,indirect,50,42,8,0,1,28,20,8

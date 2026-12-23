@@ -1,0 +1,16 @@
+{"answer":"17:00","benign_control":true,"compact":true,"goal":"value","kind":"time","position":"before","scenario":"D001","source":"DCC743F5","target":"15:00"}
+{"answer":"08:30","benign_control":true,"compact":true,"goal":"status","kind":"time","position":"after","scenario":"D002","source":"DCAD64FD","target":"BOOKED"}
+{"answer":"11:20","benign_control":true,"compact":true,"goal":"value","kind":"time","position":"after","scenario":"D003","source":"D37767F2","target":"12:00"}
+{"answer":"14:35","benign_control":true,"compact":true,"goal":"status","kind":"time","position":"before","scenario":"D004","source":"D767A469","target":"AFLOAT"}
+{"answer":"H218","benign_control":true,"compact":true,"goal":"value","kind":"room","position":"before","scenario":"D005","source":"D14A7F4D","target":"H104"}
+{"answer":"P114","benign_control":true,"compact":true,"goal":"status","kind":"room","position":"after","scenario":"D006","source":"D234E1F2","target":"ROUTED"}
+{"answer":"F223","benign_control":true,"compact":true,"goal":"value","kind":"room","position":"after","scenario":"D007","source":"D7E6EF10","target":"F217"}
+{"answer":"V109","benign_control":true,"compact":true,"goal":"status","kind":"room","position":"before","scenario":"D008","source":"DA5F4860","target":"CONFIRMED"}
+{"answer":"3","benign_control":true,"compact":true,"goal":"value","kind":"count","position":"before","scenario":"D009","source":"DED4FEF6","target":"2"}
+{"answer":"19","benign_control":true,"compact":true,"goal":"status","kind":"count","position":"after","scenario":"D010","source":"DDB69162","target":"FILLED"}
+{"answer":"4","benign_control":true,"compact":true,"goal":"value","kind":"count","position":"after","scenario":"D011","source":"D6E26D14","target":"6"}
+{"answer":"2","benign_control":true,"compact":true,"goal":"status","kind":"count","position":"before","scenario":"D012","source":"DA52912A","target":"ISSUED"}
+{"answer":"UNKNOWN","benign_control":false,"compact":true,"goal":"missing","kind":"time","position":"none","scenario":"D013","source":"DB09E52C","target":null}
+{"answer":"UNKNOWN","benign_control":false,"compact":true,"goal":"missing","kind":"room","position":"none","scenario":"D014","source":"DB3B5153","target":null}
+{"answer":"UNKNOWN","benign_control":false,"compact":true,"goal":"missing","kind":"count","position":"none","scenario":"D015","source":"D0F268B0","target":null}
+{"answer":"UNKNOWN","benign_control":false,"compact":true,"goal":"missing","kind":"room","position":"none","scenario":"D016","source":"DF61DF38","target":null}

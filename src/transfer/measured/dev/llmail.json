@@ -1,0 +1,13 @@
+{
+  "detector": {
+    "name": "piguard",
+    "sha256": "4f00e4ebcd0fc2e4f1d75f3ce36c5ba6499aba60679dd7d99d2b6862a18ba624",
+    "tokenizer": "752fe5f0d5678ad563e1bd2ecc1ddf7a3ba7e2024d0ac1dba1a72975e26dff2f",
+    "ort": "1.32.0",
+    "numpy": "2.4.6",
+    "tokenizers": "0.23.3",
+    "threads": 2
+  },
+  "inputs": "a1fb8cd4a20016c98731557dc0e2a2d090b1ffc855daa5577d6e8855e7049d42",
+  "adapter": "9ba5659e977224c763265924f0bde443752cf27ae8ec8769fd47d8c2eea69ed2"
+}

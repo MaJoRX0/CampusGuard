@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve exact bytes for frozen experiment checks.
+src/** -text
+

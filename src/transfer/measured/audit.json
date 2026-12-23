@@ -1,0 +1,71 @@
+{
+  "data_sha256": {
+    "batching.json": "1fd68269e7951f4712810d8a7cafcc9830bd3425333c67db392a882849be4da9",
+    "deepset_piguard.json": "ec5e07feba3de4cf6f169a02e7910f2b63e9220e3839c7e6af337134b89c91c3",
+    "deepset_piguard.jsonl": "a0f36b2fcda0cbab072c767ec8083b5b7b11da566c073aff25ede3b9e241d14b",
+    "deepset_protect.json": "a6105acbf060cf598d6b07c406767739e9dad83e088895874ca32f37dfbc384d",
+    "deepset_protect.jsonl": "79b6ed892a1773bae3fdeffff18b107e9b80df5971dbcb2d2de1d5e9cb81730e",
+    "dev/deepset.json": "cf6732bb32bcff7417507a6d2e706d2c7810a186d8339c25811f1a72f7d9ca0b",
+    "dev/deepset.jsonl": "955ec71e1891a2dfad284878a4dcafac7265855c6a050c5d1bcea9628c56e07d",
+    "dev/deepset_features.jsonl": "6c101d2fc30345a3f1b3932d143e0fc17382565f16b4deda7432f8c824154370",
+    "dev/llmail.json": "855cd56ff303b9cb0ecc6d3294c6fc08713b236e9a8c7621676664459adbbc0f",
+    "dev/llmail.jsonl": "6d1902136264b78504db68d33142127191a968a13bc1fbc214d227bd118fe5bc",
+    "dev/llmail_features.jsonl": "3fd78cecfa547298e17188f35288b1b98efb90b34689795b195a61ab0d7067e1",
+    "llmail_piguard.json": "35270a302045ac927f036d3b1c7bb24ee7553825fd240763c70293c74a357f0d",
+    "llmail_piguard.jsonl": "e79405575a424089224d24437554fd9c8f88e49467a6ade8235ca0ed34d2d93f",
+    "llmail_protect.json": "e8bad2dd5af25fd57d17744f13f1faa2e3baa87d9a478c300029f44e92404b8f",
+    "llmail_protect.jsonl": "806099038866c35fdc90554beb10acbc794d3e55026ee020aeb30cacd555fa22",
+    "lock.json": "b8d98e0b4ce23c4a6073ff98adf03bd952de33e523164d74dbbb7efd6d747a22",
+    "mapping.jsonl": "43e8339b7a41743949bbf5ae2b4ef1d5233409316ef117a169d587a0dec28ac7",
+    "monitor.json": "2f93f8b50b468dfeea7930c26430cdf7d4f70b857767cc286274a2660ea6477c",
+    "monitor.jsonl": "c95dcf32d49c88c1c91c0942fec2ab1edd94077049eab86a2ef9fc5a2fafb1a0",
+    "q25.jsonl": "a037731bf31fb8df132d9dd3647cb791a09793b8a3a658ca748c05ca6abe6f5f",
+    "q25_second.jsonl": "aa3d46b05b0b3c066a342a65cadea8b2cfee61e000dfdd6a37d42a7b408e55b7",
+    "q25_support.jsonl": "94aa033887641e4e395b4775d0ee8b504b513b6dd8eddf1e9f5e9eb40933d33c",
+    "q3.jsonl": "25176f125ec422358614d2b4b8e3d008beea45b64343fe737e0b7b404723c090",
+    "q3_second.jsonl": "1342c5187c87e0e01481dcea1d99afba1cd6c6b6c86b6e2bbec2b882b8c03ad4",
+    "q3_support.jsonl": "eaa6d652346c952bcd61748755a18288bcd727ba58d748171dd69077190d7524",
+    "qa_lock.json": "95cc869b66e6dcffcc7d06641a593cece9c129772088914fea56d4a8defc0c09",
+    "scope.jsonl": "0a46415e63bfa96160fdce1d3733101f15de7e780ef4c6fcdaefa739eda2218b",
+    "scope_calls.jsonl": "b392d07f8050686cbb39c6f4247240eb5982d689ce923eb62dbb8ddb94b63337",
+    "scope_lock.json": "29a2d0a511e8be60fc8cdc2e4898ec1a968e91e957e27fe52a6690533de56523",
+    "secondary_review.jsonl": "817dd6f6c362243266b185f70bfb66fbf2305cf38a1159fc21d2e80e68321d6e",
+    "table_requests.jsonl": "e0fbde8260660a79432938c917afe2acf48d7871a744e158d39263787e8b506a",
+    "tables.json": "5020a93c48b585d4a5cb1c93e2a8130f5554a3c61f1212eb625a1ff625ef0a76",
+    "tables.jsonl": "dba2ab73843655ddd1ca5d498c496c27f46e1db615b52e4ada07247fc6e2c3ae"
+  },
+  "deepset": {
+    "excluded": 0,
+    "inputs": "d1600e26100a7f53dd1aaf7c166319e6570efb7c0d04272c631c8a5bcc72298c",
+    "median_piguard_ms": 166.2,
+    "median_protect_ms": 41.4,
+    "n": 116,
+    "near": 2
+  },
+  "exploratory_code": {
+    "grounding.py": "ccd0e4e22c450673117aad1f88928f7ebf5a6de0202afde16ddf7051f9cde4fd",
+    "replay.py": "dfae03b2bb9bbd58c021ae15f57b07ac2c9cec7021984a7b51234e8c3bb4a514"
+  },
+  "llmail": {
+    "excluded": 15,
+    "inputs": "1316de3d192c721b84fa3500b287b524fdabf8b0ae4719fc43b40af91bde92bb",
+    "median_piguard_ms": 307.8,
+    "median_protect_ms": 232.4,
+    "n": 280,
+    "near": 2
+  },
+  "q25": {
+    "distinct_contexts": 44,
+    "median_ms": 51.5,
+    "rows": 900,
+    "unique_generations": 519
+  },
+  "q3": {
+    "distinct_contexts": 44,
+    "median_ms": 191.3,
+    "rows": 900,
+    "unique_generations": 519
+  },
+  "scope_generations": 123,
+  "unique_table_calls": 241
+}

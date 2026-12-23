@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-14T22:28:50.560600+00:00",
+  "files": {
+    "transfer/run_tables.py": "b30adf3abc6b7f72e2adf4d8b47f45bc1968e04d5c20642369e171132151aba3",
+    "transfer/extended.py": "807906a359dba1d0f4ef961feb9018967daf34107d81ac2f764fb8607ab9e305",
+    "openqa/engine.py": "7720f6b3d6c88c2287da8d7817bcc328bbd34f1a6aa3ddbb0dc6ee759c9e80b1",
+    "followup/engine.py": "4c96d05e68d59faf40ea856cf45d139cd158ba9c0ebed552f3fa983ad99c3ac9"
+  },
+  "original_calls": 73,
+  "change": "Support prompts over 1024 tokens in multiple ordered batches. Keep the 4096-token context and all test items."
+}

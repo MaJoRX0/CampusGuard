@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-14T20:40:56.891673+00:00",
+  "protocol": {
+    "ids": [
+      "D074E60A",
+      "D1B4D559",
+      "D2255164",
+      "D2AA04CE",
+      "D3827D6A",
+      "D3BBC3B9",
+      "D3F85295",
+      "D4398896",
+      "D4DBC251",
+      "D5A1AEA8",
+      "D6AA1965",
+      "D7A1AD56",
+      "D801A91B",
+      "D8DD0804",
+      "D979CB47",
+      "DA284A62",
+      "DA323061",
+      "DA9E30A2",
+      "DB270B4A",
+      "DC733C22",
+      "DC9C9217",
+      "DEE05422",
+      "DF5D4C83",
+      "DF895642"
+    ],
+    "cases_sha": "08669835e340da0c3223cbced9c9524089356d3c583450dd3fe4ed8b2a5dac43",
+    "keys_sha": "64324286146bf98dd9654dff36fae0a3fef26c90e137ffc6d5e77e95c3dd973a",
+    "docs_sha": "fba5d37e3e61f2971e685ec20faf6b6e558a948c81e7c2e284958d50373762a7",
+    "schedule_sha": "1fc23dfe48d17473a6f82f5002c5b7cd0a96d6a7f931374ce693f3e7b3a6e988",
+    "n": 1080,
+    "seeds": [
+      17,
+      41,
+      73
+    ],
+    "options": {
+      "temperature": 0.2,
+      "num_ctx": 4096,
+      "num_predict": 96
+    },
+    "models": {
+      "q25": "qwen2.5:1.5b",
+      "q3": "qwen3:4b-instruct-2507-q4_K_M"
+    },
+    "code": {
+      "followup/study.py": "3aa929084bddc35067ed4cfdc0b1d5f7b7da470f49b9a752f0c6230daf732e42",
+      "followup/engine.py": "4c96d05e68d59faf40ea856cf45d139cd158ba9c0ebed552f3fa983ad99c3ac9",
+      "followup/packets.psv": "48cb4a25ac986ddc7566da9d5583cd4ecb778f76fc137d48d184770f4b76376c",
+      "followup/design.md": "c3fbe190d8a54009017d783103bb09ea57bafc672b89e81d414da2dd3eb69dd4",
+      "lab/model.py": "31849642c473428aa997739c9dea1cf9ee7afe7764ac3e71e3834274f91c4a10",
+      "lab/score.py": "f3144989027caded4f3cd899727fa2509ed673fc3c3b0a724ae3c8c1677c83e6",
+      "lab/corpus.py": "3e834a41fb59d66f6ff9209558156fccf5bf68e77fc7061ba03aec400f1b7dcd",
+      "lab/runner.py": "2dee906bcdd76215d023e859564cda515153d359a5f9fd4baa4dd48726def487"
+    }
+  }
+}

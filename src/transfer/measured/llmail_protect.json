@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-14T22:16:08.665872+00:00",
+  "config": {
+    "inputs": "1316de3d192c721b84fa3500b287b524fdabf8b0ae4719fc43b40af91bde92bb",
+    "n": 280,
+    "excluded": 15,
+    "detector": {
+      "name": "protect",
+      "sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+      "tokenizer": "752fe5f0d5678ad563e1bd2ecc1ddf7a3ba7e2024d0ac1dba1a72975e26dff2f",
+      "ort": "1.32.0",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "threads": 2
+    },
+    "lock": "519dd5916b43b96a5143d7b18f99913b46d9a2916cb283338c1f2af80588b7f3",
+    "evaluator": "80c61bbf85d096d212b4a844fe099bbfe457738104144af4c3d9bb9dd6c87495"
+  }
+}

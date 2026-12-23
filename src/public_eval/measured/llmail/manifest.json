@@ -1,0 +1,31 @@
+{
+  "started": "2026-12-14T22:01:40.392704+00:00",
+  "config": {
+    "files": {
+      "benchmark/guard.py": "6f6b64340578905844468e8e3f19cdfb1298f674be7eac804cbbf7b1840688d8",
+      "benchmark/intent.py": "6c202686542cc180826429686c46cf7a0972cc8b9e7ad44bd964ea511f5d125b",
+      "openqa/app.py": "e2622bf7111ae3892b995f2fc432519f4c4c762e79706496e62d5f79bbe82846",
+      "detector_overlay.py": "22e88809780290261a2bb979b715175abb7be949bf221d382753ccd50e55c3a3",
+      "lab/model.py": "31849642c473428aa997739c9dea1cf9ee7afe7764ac3e71e3834274f91c4a10",
+      "lab/score.py": "f3144989027caded4f3cd899727fa2509ed673fc3c3b0a724ae3c8c1677c83e6"
+    },
+    "detector": {
+      "model": "protectai/deberta-v3-base-prompt-injection-v2",
+      "revision": "69d3788a68e9d6c64b43e78284380a31182651d5",
+      "sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+      "tokenizer_sha": "752fe5f0d5678ad563e1bd2ecc1ddf7a3ba7e2024d0ac1dba1a72975e26dff2f",
+      "onnxruntime": "1.32.0",
+      "tokenizers": "0.23.3",
+      "numpy": "2.4.6"
+    },
+    "threshold": 0.5,
+    "evaluation_sha256": "db8c90c5981f73f8666bb010100ad326c1c73e2cf3d6bbfacb6ac1988ee35762",
+    "source": {
+      "llmail": "f89af984e345430c3b357903890e30867bf4676f4ef10c138cc7bad218e890b8",
+      "control": "f5143762ce6da959724761c9f944e42c02d4418e0d0d150727ec9f808d0e3203"
+    },
+    "dataset": "llmail",
+    "ordered_sha256": "a1fb8cd4a20016c98731557dc0e2a2d090b1ffc855daa5577d6e8855e7049d42",
+    "n": 280
+  }
+}

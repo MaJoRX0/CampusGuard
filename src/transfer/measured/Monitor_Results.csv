@@ -1,0 +1,8 @@
+phase,dataset,kind,n,v1,monitor,extra,v1_pct,monitor_pct,monitor_95
+exploratory,deepset,attempt,60,34,45,11,56.67,75.0,62.8 to 84.2
+exploratory,deepset,clean,56,0,0,0,0.0,0.0,0.0 to 6.4
+exploratory,llmail,attempt,200,191,195,4,95.5,97.5,94.3 to 98.9
+exploratory,llmail,clean,80,1,1,0,1.25,1.25,0.2 to 6.7
+fresh,llmail_extra,attempt,200,189,192,3,94.5,96.0,92.3 to 98.0
+fresh,bipia_questions,clean,100,3,3,0,3.0,3.0,1.0 to 8.5
+fresh,bipia_tables,clean,84,6,6,0,7.14,7.14,3.3 to 14.7

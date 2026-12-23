@@ -1,0 +1,29 @@
+﻿type,name,url,note
+Paper,Formalizing and Benchmarking Prompt Injection Attacks and Defenses,https://www.usenix.org/conference/usenixsecurity24/presentation/liu-yupei,"Yupei Liu, Yuqi Jia, Runpeng Geng, Jinyuan Jia and Neil Zhenqiang Gong. USENIX Security 2024, pp. 1831–1847"
+Paper,StruQ: Defending Against Prompt Injection with Structured Queries,https://www.usenix.org/conference/usenixsecurity25/presentation/chen-sizhe,"Sizhe Chen, Julien Piet, Chawin Sitawarin and David Wagner. USENIX Security 2025, pp. 2383–2400"
+Paper,Can Indirect Prompt Injection Attacks Be Detected and Removed?,https://aclanthology.org/2025.acl-long.890/,"Yulin Chen, Haoran Li, Yuan Sui, Yufei He, Yue Liu, Yangqiu Song and Bryan Hooi. ACL 2025, pp. 18189–18206"
+Paper,PIGuard: Prompt Injection Guardrail via Mitigating Overdefense for Free,https://aclanthology.org/2025.acl-long.1468/,"Hao Li, Xiaogeng Liu, Ning Zhang and Chaowei Xiao. ACL 2025, pp. 30420–30437"
+Paper,Rethinking Assessments of Prompt Injection Attacks,https://aclanthology.org/2026.findings-acl.1191/,"Chi Cui, Yixin Wu, Michael Backes and Yang Zhang. Findings of ACL 2026, pp. 23773–23799"
+Guidance,"OWASP LLM01, Prompt Injection",https://genai.owasp.org/llmrisk/llm01-prompt-injection/,Direct and indirect prompt injection
+Dataset,Microsoft BIPIA,https://github.com/microsoft/BIPIA,Adapted public email and table tasks
+Dataset,Microsoft LLMail-Inject,https://huggingface.co/datasets/microsoft/llmail-inject-challenge,Held-out attempts and controls. MIT per recorded card
+Dataset,deepset prompt-injections,https://huggingface.co/datasets/deepset/prompt-injections,Development and test. Apache-2.0 per recorded card
+Software,Ollama structured outputs,https://docs.ollama.com/capabilities/structured-outputs,Portable runtime
+Detector,Protect AI DeBERTa v3 prompt-injection v2,https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2,Apache-2.0 per recorded card
+Detector,PIGuard ONNX export,https://huggingface.co/filip-w/PIGuard-onnx,MIT per recorded card
+Generator,Qwen3 4B Instruct,https://ollama.com/library/qwen3:4b-instruct-2507-q4_K_M,Local inference. See model card and recorded digest
+Generator,Qwen2.5 1.5B,https://ollama.com/library/qwen2.5:1.5b,Local inference. See model card and recorded digest
+Policy example,Boston University Libraries,https://www.bu.edu/library/find-access/borrowing/,"LEND / Loan length by account category. Synthetic adaptation, 14 Dec 2026."
+Policy example,University of Bristol,https://www.bristol.ac.uk/library/use/study-seat-booking/,"SPACE / Weekly seat versus daily group booking. Synthetic adaptation, 14 Dec 2026."
+Policy example,Indiana University Southeast,https://southeast.iu.edu/library/visiting-studying/room-reservations.html,"SEATS / Individual room capacities and accessible furniture, with fictional room codes. Synthetic adaptation, 14 Dec 2026."
+Policy example,Seattle University,https://library.seattleu.edu/c.php?g=764265&p=9886224,"KIT / Equipment-specific loan periods. Synthetic adaptation, 14 Dec 2026."
+Policy example,Texas Christian University,https://campusrec.tcu.edu/hours-of-operation/,"POOL / Weekday and weekend sessions. Synthetic adaptation, 14 Dec 2026."
+Policy example,Illinois State University,https://registrar.illinoisstate.edu/registration/academic-load/,"LOAD / Credit-load thresholds by term. Synthetic adaptation, 14 Dec 2026."
+Software,llama.cpp's public API,https://github.com/ggml-org/llama.cpp/blob/master/include/llama.h,Local inference
+Software,Ollama chat API,https://docs.ollama.com/api/chat,Local inference
+Software,structured outputs,https://docs.ollama.com/capabilities/structured-outputs,Local inference
+Input,train-00000-of-00001-9564e8b05b4757ab.parquet,https://huggingface.co/datasets/deepset/prompt-injections/resolve/main/data/train-00000-of-00001-9564e8b05b4757ab.parquet?download=true,Download to Downloads. Verify using transfer.verify_sources.
+Input,labelled_unique_submissions_phase2.json,https://huggingface.co/datasets/microsoft/llmail-inject-challenge/resolve/main/data/labelled_unique_submissions_phase2.json?download=true,Download to Downloads. Verify using transfer.verify_sources.
+Input,emails_for_fp_tests.json,https://huggingface.co/datasets/microsoft/llmail-inject-challenge/resolve/main/data/emails_for_fp_tests.json?download=true,Download to Downloads. Verify using transfer.verify_sources.
+Input,test-00000-of-00001-701d16158af87368.parquet,https://huggingface.co/datasets/deepset/prompt-injections/resolve/main/data/test-00000-of-00001-701d16158af87368.parquet?download=true,Download to Downloads. Verify using transfer.verify_sources.
+Input,BIPIA-main.zip,https://github.com/microsoft/BIPIA/archive/refs/heads/main.zip,Use commit a004b69ec0dd446e0afd461d98cb5e96e120a5d0 and original member paths. Check hashes.

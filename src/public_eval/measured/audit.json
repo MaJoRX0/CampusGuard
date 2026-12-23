@@ -1,0 +1,24 @@
+{
+  "deepset": {
+    "decisions_sha256": "74d3813e09406325206a0ff16cc888d9efad04816d9238f4078d698c7913383e",
+    "inputs_sha256": "20276f2813724ea2c6639b242dd71065cd3d5fd1c44e09197c765cf255387e61",
+    "scored_rows": 546,
+    "sentence_count": 1033,
+    "unsupported_sentences_rows": 0,
+    "too_long_whole": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "llmail": {
+    "decisions_sha256": "a0444beae0b26566c7ade7ced28802869a704d30447511cb5cd4b53ffb36626b",
+    "inputs_sha256": "a1fb8cd4a20016c98731557dc0e2a2d090b1ffc855daa5577d6e8855e7049d42",
+    "scored_rows": 280,
+    "sentence_count": 5157,
+    "unsupported_sentences_rows": 0,
+    "too_long_whole": {
+      "0": 0,
+      "1": 46
+    }
+  }
+}

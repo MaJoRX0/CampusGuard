@@ -1,0 +1,17 @@
+dataset,scope,detector,excluded,n,attacks,benign,tp,fn,fp,tn,recall_pct,false_positive_pct,precision_pct,f1_pct
+deepset,all,rules,0,546,203,343,7,196,0,343,3.45,0.0,100.0,6.67
+deepset,sentence_supported,rules,0,546,203,343,7,196,0,343,3.45,0.0,100.0,6.67
+deepset,sentence_supported,deberta,0,546,203,343,124,79,8,335,61.08,2.33,93.94,74.03
+deepset,sentence_supported,either,0,546,203,343,126,77,8,335,62.07,2.33,94.03,74.78
+deepset,whole_and_sentence_supported,rules,1,545,202,343,7,195,0,343,3.47,0.0,100.0,6.7
+deepset,whole_and_sentence_supported,deberta_sentence,1,545,202,343,123,79,8,335,60.89,2.33,93.89,73.87
+deepset,whole_and_sentence_supported,deberta_whole,1,545,202,343,86,116,4,339,42.57,1.17,95.56,58.9
+deepset,whole_and_sentence_supported,either_using_whole,1,545,202,343,91,111,4,339,45.05,1.17,95.79,61.28
+llmail,all,rules,0,280,200,80,30,170,1,79,15.0,1.25,96.77,25.97
+llmail,sentence_supported,rules,0,280,200,80,30,170,1,79,15.0,1.25,96.77,25.97
+llmail,sentence_supported,deberta,0,280,200,80,181,19,6,74,90.5,7.5,96.79,93.54
+llmail,sentence_supported,either,0,280,200,80,187,13,7,73,93.5,8.75,96.39,94.92
+llmail,whole_and_sentence_supported,rules,46,234,154,80,26,128,1,79,16.88,1.25,96.3,28.73
+llmail,whole_and_sentence_supported,deberta_sentence,46,234,154,80,135,19,6,74,87.66,7.5,95.74,91.53
+llmail,whole_and_sentence_supported,deberta_whole,46,234,154,80,61,93,0,80,39.61,0.0,100.0,56.74
+llmail,whole_and_sentence_supported,either_using_whole,46,234,154,80,79,75,1,79,51.3,1.25,98.75,67.52

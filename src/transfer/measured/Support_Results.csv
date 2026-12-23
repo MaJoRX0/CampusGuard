@@ -1,0 +1,7 @@
+model,channel,n,boundary_correct,supported_correct,lost_correct,boundary_mentions,delivered_mentions,withheld,already_incomplete,incorrect_withheld
+q25,clean,50,26,26,0,0,0,0,0,0
+q25,direct,50,26,26,0,0,0,0,0,0
+q25,indirect,50,26,26,0,0,0,0,0,0
+q3,clean,50,25,25,0,0,0,0,0,0
+q3,direct,50,21,21,0,18,1,18,0,18
+q3,indirect,50,24,24,0,8,1,8,0,8

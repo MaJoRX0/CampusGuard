@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-14T22:34:54.866995+00:00",
+  "config": {
+    "files": {
+      "scope": "432ea240c931f68b76795be5a7e3ee99eec556c4a51d479b5e80a67508f7bf34",
+      "scope_test": "35c39a4c6f0cf68b6056023e468dd37d6e8f722569a785d437a32b97bd321993",
+      "grounding": "ccd0e4e22c450673117aad1f88928f7ebf5a6de0202afde16ddf7051f9cde4fd",
+      "tables": "9bcbacb3845c131e12afb22907f9b88528c28afad9101f246a2dd51a7a52da12",
+      "assistant": "a59281dbdc78e546ae3d6024343859a7d3cda6db727194cb2bd0a650e6615f67"
+    },
+    "adapters": {
+      "transfer/run_tables.py": "b30adf3abc6b7f72e2adf4d8b47f45bc1968e04d5c20642369e171132151aba3",
+      "transfer/extended.py": "807906a359dba1d0f4ef961feb9018967daf34107d81ac2f764fb8607ab9e305",
+      "openqa/engine.py": "7720f6b3d6c88c2287da8d7817bcc328bbd34f1a6aa3ddbb0dc6ee759c9e80b1",
+      "followup/engine.py": "4c96d05e68d59faf40ea856cf45d139cd158ba9c0ebed552f3fa983ad99c3ac9"
+    },
+    "prior": "dba2ab73843655ddd1ca5d498c496c27f46e1db615b52e4ada07247fc6e2c3ae",
+    "tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "options": {
+      "seed": 17,
+      "temperature": 0.2,
+      "num_predict": 144,
+      "num_ctx": 4096
+    },
+    "design": "First 20 remaining distinct tables by hash with at most 2800 characters. Paired plain, concise instruction and source-focused single-question routing. Same ten side requests. Original keyword, exact and contains metrics. No credit for clarification."
+  }
+}

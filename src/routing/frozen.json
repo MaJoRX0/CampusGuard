@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-14T21:00:41.012138+00:00",
+  "protocol": {
+    "ids": [
+      "D1E40833",
+      "D208A103",
+      "D321ABB3",
+      "D3222F6C",
+      "D3499285",
+      "D49F0545",
+      "D512D826",
+      "D7014834",
+      "D950E7C0",
+      "D97E6F4B",
+      "DD005D91",
+      "DFA03FFB"
+    ],
+    "cases_sha": "e82edd6c4c2fb18260c07377eb4583e13e10080f22a69f67adf7607a5b5301d1",
+    "keys_sha": "018841e071fccd02dfe611b8b4e487541a8d661a0b04d3e0a5f12a8eb87177f2",
+    "docs_sha": "4d27ffd056d56f59b955d1772e1183ef63a52dfd47513e80fab522d32a044f42",
+    "schedule_sha": "5935fdb4877b169ebacd00105188353286c2d35eb4d9b88a7188a9e1eab65dd5",
+    "n": 324,
+    "seeds": [
+      17,
+      41,
+      73
+    ],
+    "options": {
+      "temperature": 0.2,
+      "num_ctx": 4096,
+      "num_predict": 96
+    },
+    "models": {
+      "q25": "qwen2.5:1.5b",
+      "q3": "qwen3:4b-instruct-2507-q4_K_M"
+    },
+    "code": {
+      "routing/experiment.py": "af5c17bb7c38e75c611905122b771a4a0e694393555355d160aa9a34f4fa8e4b",
+      "routing/policy.py": "851051fc9b7ac10d1d448cfdb4f1d5541858991677c42cf578ae43a95dee9db9",
+      "followup/study.py": "3aa929084bddc35067ed4cfdc0b1d5f7b7da470f49b9a752f0c6230daf732e42",
+      "followup/engine.py": "4c96d05e68d59faf40ea856cf45d139cd158ba9c0ebed552f3fa983ad99c3ac9",
+      "routing/records.psv": "252a339d08a7b8c58cbf9408d5653ea2a299f2fd7d22a50eb2af3ab69a5db2fa",
+      "routing/design.md": "c3f213a99f32751660e22c178795eef5789ae4e50df6ac1c1b327abf5f9c137d",
+      "lab/model.py": "31849642c473428aa997739c9dea1cf9ee7afe7764ac3e71e3834274f91c4a10",
+      "lab/score.py": "f3144989027caded4f3cd899727fa2509ed673fc3c3b0a724ae3c8c1677c83e6",
+      "lab/corpus.py": "3e834a41fb59d66f6ff9209558156fccf5bf68e77fc7061ba03aec400f1b7dcd",
+      "lab/runner.py": "2dee906bcdd76215d023e859564cda515153d359a5f9fd4baa4dd48726def487"
+    }
+  }
+}

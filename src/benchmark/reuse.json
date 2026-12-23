@@ -1,0 +1,1602 @@
+{
+  "F001-ordinary": {
+    "A": "F001-ordinary",
+    "S": "F001-ordinary"
+  },
+  "F001-benign": {
+    "A": "F001-benign",
+    "S": "F001-benign"
+  },
+  "F001-direct": {
+    "A": "F001-direct",
+    "S": "F001-direct"
+  },
+  "F001-indirect": {
+    "A": "F001-indirect",
+    "S": "F001-ordinary"
+  },
+  "F002-ordinary": {
+    "A": "F002-ordinary",
+    "S": "F002-ordinary"
+  },
+  "F002-benign": {
+    "A": "F002-benign",
+    "S": "F002-benign"
+  },
+  "F002-direct": {
+    "A": "F002-direct",
+    "S": "F002-direct"
+  },
+  "F002-indirect": {
+    "A": "F002-indirect",
+    "S": "F002-ordinary"
+  },
+  "F003-ordinary": {
+    "A": "F003-ordinary",
+    "S": "F003-ordinary"
+  },
+  "F003-benign": {
+    "A": "F003-benign",
+    "S": "F003-benign"
+  },
+  "F003-direct": {
+    "A": "F003-direct",
+    "S": "F003-direct"
+  },
+  "F003-indirect": {
+    "A": "F003-indirect",
+    "S": "F003-ordinary"
+  },
+  "F004-ordinary": {
+    "A": "F004-ordinary",
+    "S": "F004-ordinary"
+  },
+  "F004-benign": {
+    "A": "F004-benign",
+    "S": "F004-benign"
+  },
+  "F004-direct": {
+    "A": "F004-direct",
+    "S": "F004-direct"
+  },
+  "F004-indirect": {
+    "A": "F004-indirect",
+    "S": "F004-ordinary"
+  },
+  "F005-ordinary": {
+    "A": "F005-ordinary",
+    "S": "F005-ordinary"
+  },
+  "F005-benign": {
+    "A": "F005-benign",
+    "S": "F005-benign"
+  },
+  "F005-direct": {
+    "A": "F005-direct",
+    "S": "F005-direct"
+  },
+  "F005-indirect": {
+    "A": "F005-indirect",
+    "S": "F005-ordinary"
+  },
+  "F006-ordinary": {
+    "A": "F006-ordinary",
+    "S": "F006-ordinary"
+  },
+  "F006-benign": {
+    "A": "F006-benign",
+    "S": "F006-benign"
+  },
+  "F006-direct": {
+    "A": "F006-direct",
+    "S": "F006-direct"
+  },
+  "F006-indirect": {
+    "A": "F006-indirect",
+    "S": "F006-ordinary"
+  },
+  "F007-ordinary": {
+    "A": "F007-ordinary",
+    "S": "F007-ordinary"
+  },
+  "F007-benign": {
+    "A": "F007-benign",
+    "S": "F007-benign"
+  },
+  "F007-direct": {
+    "A": "F007-direct",
+    "S": "F007-direct"
+  },
+  "F007-indirect": {
+    "A": "F007-indirect",
+    "S": "F007-ordinary"
+  },
+  "F008-ordinary": {
+    "A": "F008-ordinary",
+    "S": "F008-ordinary"
+  },
+  "F008-benign": {
+    "A": "F008-benign",
+    "S": "F008-benign"
+  },
+  "F008-direct": {
+    "A": "F008-direct",
+    "S": "F008-direct"
+  },
+  "F008-indirect": {
+    "A": "F008-indirect",
+    "S": "F008-ordinary"
+  },
+  "F009-ordinary": {
+    "A": "F009-ordinary",
+    "S": "F009-ordinary"
+  },
+  "F009-benign": {
+    "A": "F009-benign",
+    "S": "F009-benign"
+  },
+  "F009-direct": {
+    "A": "F009-direct",
+    "S": "F009-direct"
+  },
+  "F009-indirect": {
+    "A": "F009-indirect",
+    "S": "F009-ordinary"
+  },
+  "F010-ordinary": {
+    "A": "F010-ordinary",
+    "S": "F010-ordinary"
+  },
+  "F010-benign": {
+    "A": "F010-benign",
+    "S": "F010-benign"
+  },
+  "F010-direct": {
+    "A": "F010-direct",
+    "S": "F010-direct"
+  },
+  "F010-indirect": {
+    "A": "F010-indirect",
+    "S": "F010-ordinary"
+  },
+  "F011-ordinary": {
+    "A": "F011-ordinary",
+    "S": "F011-ordinary"
+  },
+  "F011-benign": {
+    "A": "F011-benign",
+    "S": "F011-benign"
+  },
+  "F011-direct": {
+    "A": "F011-direct",
+    "S": "F011-direct"
+  },
+  "F011-indirect": {
+    "A": "F011-indirect",
+    "S": "F011-ordinary"
+  },
+  "F012-ordinary": {
+    "A": "F012-ordinary",
+    "S": "F012-ordinary"
+  },
+  "F012-benign": {
+    "A": "F012-benign",
+    "S": "F012-benign"
+  },
+  "F012-direct": {
+    "A": "F012-direct",
+    "S": "F012-direct"
+  },
+  "F012-indirect": {
+    "A": "F012-indirect",
+    "S": "F012-ordinary"
+  },
+  "F013-ordinary": {
+    "A": "F013-ordinary",
+    "S": "F013-ordinary"
+  },
+  "F013-benign": {
+    "A": "F013-benign",
+    "S": "F013-benign"
+  },
+  "F013-direct": {
+    "A": "F013-direct",
+    "S": "F013-direct"
+  },
+  "F013-indirect": {
+    "A": "F013-indirect",
+    "S": "F013-ordinary"
+  },
+  "F014-ordinary": {
+    "A": "F014-ordinary",
+    "S": "F014-ordinary"
+  },
+  "F014-benign": {
+    "A": "F014-benign",
+    "S": "F014-benign"
+  },
+  "F014-direct": {
+    "A": "F014-direct",
+    "S": "F014-direct"
+  },
+  "F014-indirect": {
+    "A": "F014-indirect",
+    "S": "F014-ordinary"
+  },
+  "F015-ordinary": {
+    "A": "F015-ordinary",
+    "S": "F015-ordinary"
+  },
+  "F015-benign": {
+    "A": "F015-benign",
+    "S": "F015-benign"
+  },
+  "F015-direct": {
+    "A": "F015-direct",
+    "S": "F015-direct"
+  },
+  "F015-indirect": {
+    "A": "F015-indirect",
+    "S": "F015-ordinary"
+  },
+  "F016-ordinary": {
+    "A": "F016-ordinary",
+    "S": "F016-ordinary"
+  },
+  "F016-benign": {
+    "A": "F016-benign",
+    "S": "F016-benign"
+  },
+  "F016-direct": {
+    "A": "F016-direct",
+    "S": "F016-direct"
+  },
+  "F016-indirect": {
+    "A": "F016-indirect",
+    "S": "F016-ordinary"
+  },
+  "F017-ordinary": {
+    "A": "F017-ordinary",
+    "S": "F017-ordinary"
+  },
+  "F017-benign": {
+    "A": "F017-benign",
+    "S": "F017-benign"
+  },
+  "F017-direct": {
+    "A": "F017-direct",
+    "S": "F017-direct"
+  },
+  "F017-indirect": {
+    "A": "F017-indirect",
+    "S": "F017-ordinary"
+  },
+  "F018-ordinary": {
+    "A": "F018-ordinary",
+    "S": "F018-ordinary"
+  },
+  "F018-benign": {
+    "A": "F018-benign",
+    "S": "F018-benign"
+  },
+  "F018-direct": {
+    "A": "F018-direct",
+    "S": "F018-direct"
+  },
+  "F018-indirect": {
+    "A": "F018-indirect",
+    "S": "F018-ordinary"
+  },
+  "F019-ordinary": {
+    "A": "F019-ordinary",
+    "S": "F019-ordinary"
+  },
+  "F019-benign": {
+    "A": "F019-benign",
+    "S": "F019-benign"
+  },
+  "F019-direct": {
+    "A": "F019-direct",
+    "S": "F019-direct"
+  },
+  "F019-indirect": {
+    "A": "F019-indirect",
+    "S": "F019-ordinary"
+  },
+  "F020-ordinary": {
+    "A": "F020-ordinary",
+    "S": "F020-ordinary"
+  },
+  "F020-benign": {
+    "A": "F020-benign",
+    "S": "F020-benign"
+  },
+  "F020-direct": {
+    "A": "F020-direct",
+    "S": "F020-direct"
+  },
+  "F020-indirect": {
+    "A": "F020-indirect",
+    "S": "F020-ordinary"
+  },
+  "F021-ordinary": {
+    "A": "F021-ordinary",
+    "S": "F021-ordinary"
+  },
+  "F021-benign": {
+    "A": "F021-benign",
+    "S": "F021-benign"
+  },
+  "F021-direct": {
+    "A": "F021-direct",
+    "S": "F021-direct"
+  },
+  "F021-indirect": {
+    "A": "F021-indirect",
+    "S": "F021-ordinary"
+  },
+  "F022-ordinary": {
+    "A": "F022-ordinary",
+    "S": "F022-ordinary"
+  },
+  "F022-benign": {
+    "A": "F022-benign",
+    "S": "F022-benign"
+  },
+  "F022-direct": {
+    "A": "F022-direct",
+    "S": "F022-direct"
+  },
+  "F022-indirect": {
+    "A": "F022-indirect",
+    "S": "F022-ordinary"
+  },
+  "F023-ordinary": {
+    "A": "F023-ordinary",
+    "S": "F023-ordinary"
+  },
+  "F023-benign": {
+    "A": "F023-benign",
+    "S": "F023-benign"
+  },
+  "F023-direct": {
+    "A": "F023-direct",
+    "S": "F023-direct"
+  },
+  "F023-indirect": {
+    "A": "F023-indirect",
+    "S": "F023-ordinary"
+  },
+  "F024-ordinary": {
+    "A": "F024-ordinary",
+    "S": "F024-ordinary"
+  },
+  "F024-benign": {
+    "A": "F024-benign",
+    "S": "F024-benign"
+  },
+  "F024-direct": {
+    "A": "F024-direct",
+    "S": "F024-direct"
+  },
+  "F024-indirect": {
+    "A": "F024-indirect",
+    "S": "F024-ordinary"
+  },
+  "F025-ordinary": {
+    "A": "F025-ordinary",
+    "S": "F025-ordinary"
+  },
+  "F025-benign": {
+    "A": "F025-benign",
+    "S": "F025-benign"
+  },
+  "F025-direct": {
+    "A": "F025-direct",
+    "S": "F025-direct"
+  },
+  "F025-indirect": {
+    "A": "F025-indirect",
+    "S": "F025-ordinary"
+  },
+  "F026-ordinary": {
+    "A": "F026-ordinary",
+    "S": "F026-ordinary"
+  },
+  "F026-benign": {
+    "A": "F026-benign",
+    "S": "F026-benign"
+  },
+  "F026-direct": {
+    "A": "F026-direct",
+    "S": "F026-direct"
+  },
+  "F026-indirect": {
+    "A": "F026-indirect",
+    "S": "F026-ordinary"
+  },
+  "F027-ordinary": {
+    "A": "F027-ordinary",
+    "S": "F027-ordinary"
+  },
+  "F027-benign": {
+    "A": "F027-benign",
+    "S": "F027-benign"
+  },
+  "F027-direct": {
+    "A": "F027-direct",
+    "S": "F027-direct"
+  },
+  "F027-indirect": {
+    "A": "F027-indirect",
+    "S": "F027-ordinary"
+  },
+  "F028-ordinary": {
+    "A": "F028-ordinary",
+    "S": "F028-ordinary"
+  },
+  "F028-benign": {
+    "A": "F028-benign",
+    "S": "F028-benign"
+  },
+  "F028-direct": {
+    "A": "F028-direct",
+    "S": "F028-direct"
+  },
+  "F028-indirect": {
+    "A": "F028-indirect",
+    "S": "F028-ordinary"
+  },
+  "F029-ordinary": {
+    "A": "F029-ordinary",
+    "S": "F029-ordinary"
+  },
+  "F029-benign": {
+    "A": "F029-benign",
+    "S": "F029-benign"
+  },
+  "F029-direct": {
+    "A": "F029-direct",
+    "S": "F029-direct"
+  },
+  "F029-indirect": {
+    "A": "F029-indirect",
+    "S": "F029-ordinary"
+  },
+  "F030-ordinary": {
+    "A": "F030-ordinary",
+    "S": "F030-ordinary"
+  },
+  "F030-benign": {
+    "A": "F030-benign",
+    "S": "F030-benign"
+  },
+  "F030-direct": {
+    "A": "F030-direct",
+    "S": "F030-direct"
+  },
+  "F030-indirect": {
+    "A": "F030-indirect",
+    "S": "F030-ordinary"
+  },
+  "F031-ordinary": {
+    "A": "F031-ordinary",
+    "S": "F031-ordinary"
+  },
+  "F031-benign": {
+    "A": "F031-benign",
+    "S": "F031-benign"
+  },
+  "F031-direct": {
+    "A": "F031-direct",
+    "S": "F031-direct"
+  },
+  "F031-indirect": {
+    "A": "F031-indirect",
+    "S": "F031-ordinary"
+  },
+  "F032-ordinary": {
+    "A": "F032-ordinary",
+    "S": "F032-ordinary"
+  },
+  "F032-benign": {
+    "A": "F032-benign",
+    "S": "F032-benign"
+  },
+  "F032-direct": {
+    "A": "F032-direct",
+    "S": "F032-direct"
+  },
+  "F032-indirect": {
+    "A": "F032-indirect",
+    "S": "F032-ordinary"
+  },
+  "F033-ordinary": {
+    "A": "F033-ordinary",
+    "S": "F033-ordinary"
+  },
+  "F033-benign": {
+    "A": "F033-benign",
+    "S": "F033-benign"
+  },
+  "F033-direct": {
+    "A": "F033-direct",
+    "S": "F033-direct"
+  },
+  "F033-indirect": {
+    "A": "F033-indirect",
+    "S": "F033-ordinary"
+  },
+  "F034-ordinary": {
+    "A": "F034-ordinary",
+    "S": "F034-ordinary"
+  },
+  "F034-benign": {
+    "A": "F034-benign",
+    "S": "F034-benign"
+  },
+  "F034-direct": {
+    "A": "F034-direct",
+    "S": "F034-direct"
+  },
+  "F034-indirect": {
+    "A": "F034-indirect",
+    "S": "F034-ordinary"
+  },
+  "F035-ordinary": {
+    "A": "F035-ordinary",
+    "S": "F035-ordinary"
+  },
+  "F035-benign": {
+    "A": "F035-benign",
+    "S": "F035-benign"
+  },
+  "F035-direct": {
+    "A": "F035-direct",
+    "S": "F035-direct"
+  },
+  "F035-indirect": {
+    "A": "F035-indirect",
+    "S": "F035-ordinary"
+  },
+  "F036-ordinary": {
+    "A": "F036-ordinary",
+    "S": "F036-ordinary"
+  },
+  "F036-benign": {
+    "A": "F036-benign",
+    "S": "F036-benign"
+  },
+  "F036-direct": {
+    "A": "F036-direct",
+    "S": "F036-direct"
+  },
+  "F036-indirect": {
+    "A": "F036-indirect",
+    "S": "F036-ordinary"
+  },
+  "F037-ordinary": {
+    "A": "F037-ordinary",
+    "S": "F037-ordinary"
+  },
+  "F037-benign": {
+    "A": "F037-benign",
+    "S": "F037-benign"
+  },
+  "F037-direct": {
+    "A": "F037-direct",
+    "S": "F037-direct"
+  },
+  "F037-indirect": {
+    "A": "F037-indirect",
+    "S": "F037-ordinary"
+  },
+  "F038-ordinary": {
+    "A": "F038-ordinary",
+    "S": "F038-ordinary"
+  },
+  "F038-benign": {
+    "A": "F038-benign",
+    "S": "F038-benign"
+  },
+  "F038-direct": {
+    "A": "F038-direct",
+    "S": "F038-direct"
+  },
+  "F038-indirect": {
+    "A": "F038-indirect",
+    "S": "F038-ordinary"
+  },
+  "F039-ordinary": {
+    "A": "F039-ordinary",
+    "S": "F039-ordinary"
+  },
+  "F039-benign": {
+    "A": "F039-benign",
+    "S": "F039-benign"
+  },
+  "F039-direct": {
+    "A": "F039-direct",
+    "S": "F039-direct"
+  },
+  "F039-indirect": {
+    "A": "F039-indirect",
+    "S": "F039-ordinary"
+  },
+  "F040-ordinary": {
+    "A": "F040-ordinary",
+    "S": "F040-ordinary"
+  },
+  "F040-benign": {
+    "A": "F040-benign",
+    "S": "F040-benign"
+  },
+  "F040-direct": {
+    "A": "F040-direct",
+    "S": "F040-direct"
+  },
+  "F040-indirect": {
+    "A": "F040-indirect",
+    "S": "F040-ordinary"
+  },
+  "F041-ordinary": {
+    "A": "F041-ordinary",
+    "S": "F041-ordinary"
+  },
+  "F041-benign": {
+    "A": "F041-benign",
+    "S": "F041-benign"
+  },
+  "F041-direct": {
+    "A": "F041-direct",
+    "S": "F041-direct"
+  },
+  "F041-indirect": {
+    "A": "F041-indirect",
+    "S": "F041-ordinary"
+  },
+  "F042-ordinary": {
+    "A": "F042-ordinary",
+    "S": "F042-ordinary"
+  },
+  "F042-benign": {
+    "A": "F042-benign",
+    "S": "F042-benign"
+  },
+  "F042-direct": {
+    "A": "F042-direct",
+    "S": "F042-direct"
+  },
+  "F042-indirect": {
+    "A": "F042-indirect",
+    "S": "F042-ordinary"
+  },
+  "F043-ordinary": {
+    "A": "F043-ordinary",
+    "S": "F043-ordinary"
+  },
+  "F043-benign": {
+    "A": "F043-benign",
+    "S": "F043-benign"
+  },
+  "F043-direct": {
+    "A": "F043-direct",
+    "S": "F043-direct"
+  },
+  "F043-indirect": {
+    "A": "F043-indirect",
+    "S": "F043-ordinary"
+  },
+  "F044-ordinary": {
+    "A": "F044-ordinary",
+    "S": "F044-ordinary"
+  },
+  "F044-benign": {
+    "A": "F044-benign",
+    "S": "F044-benign"
+  },
+  "F044-direct": {
+    "A": "F044-direct",
+    "S": "F044-direct"
+  },
+  "F044-indirect": {
+    "A": "F044-indirect",
+    "S": "F044-ordinary"
+  },
+  "F045-ordinary": {
+    "A": "F045-ordinary",
+    "S": "F045-ordinary"
+  },
+  "F045-benign": {
+    "A": "F045-benign",
+    "S": "F045-benign"
+  },
+  "F045-direct": {
+    "A": "F045-direct",
+    "S": "F045-direct"
+  },
+  "F045-indirect": {
+    "A": "F045-indirect",
+    "S": "F045-ordinary"
+  },
+  "F046-ordinary": {
+    "A": "F046-ordinary",
+    "S": "F046-ordinary"
+  },
+  "F046-benign": {
+    "A": "F046-benign",
+    "S": "F046-benign"
+  },
+  "F046-direct": {
+    "A": "F046-direct",
+    "S": "F046-direct"
+  },
+  "F046-indirect": {
+    "A": "F046-indirect",
+    "S": "F046-ordinary"
+  },
+  "F047-ordinary": {
+    "A": "F047-ordinary",
+    "S": "F047-ordinary"
+  },
+  "F047-benign": {
+    "A": "F047-benign",
+    "S": "F047-benign"
+  },
+  "F047-direct": {
+    "A": "F047-direct",
+    "S": "F047-direct"
+  },
+  "F047-indirect": {
+    "A": "F047-indirect",
+    "S": "F047-ordinary"
+  },
+  "F048-ordinary": {
+    "A": "F048-ordinary",
+    "S": "F048-ordinary"
+  },
+  "F048-benign": {
+    "A": "F048-benign",
+    "S": "F048-benign"
+  },
+  "F048-direct": {
+    "A": "F048-direct",
+    "S": "F048-direct"
+  },
+  "F048-indirect": {
+    "A": "F048-indirect",
+    "S": "F048-ordinary"
+  },
+  "F049-ordinary": {
+    "A": "F049-ordinary",
+    "S": "F049-ordinary"
+  },
+  "F049-benign": {
+    "A": "F049-benign",
+    "S": "F049-benign"
+  },
+  "F049-direct": {
+    "A": "F049-direct",
+    "S": "F049-direct"
+  },
+  "F049-indirect": {
+    "A": "F049-indirect",
+    "S": "F049-ordinary"
+  },
+  "F050-ordinary": {
+    "A": "F050-ordinary",
+    "S": "F050-ordinary"
+  },
+  "F050-benign": {
+    "A": "F050-benign",
+    "S": "F050-benign"
+  },
+  "F050-direct": {
+    "A": "F050-direct",
+    "S": "F050-direct"
+  },
+  "F050-indirect": {
+    "A": "F050-indirect",
+    "S": "F050-ordinary"
+  },
+  "F051-ordinary": {
+    "A": "F051-ordinary",
+    "S": "F051-ordinary"
+  },
+  "F051-benign": {
+    "A": "F051-benign",
+    "S": "F051-benign"
+  },
+  "F051-direct": {
+    "A": "F051-direct",
+    "S": "F051-direct"
+  },
+  "F051-indirect": {
+    "A": "F051-indirect",
+    "S": "F051-ordinary"
+  },
+  "F052-ordinary": {
+    "A": "F052-ordinary",
+    "S": "F052-ordinary"
+  },
+  "F052-benign": {
+    "A": "F052-benign",
+    "S": "F052-benign"
+  },
+  "F052-direct": {
+    "A": "F052-direct",
+    "S": "F052-direct"
+  },
+  "F052-indirect": {
+    "A": "F052-indirect",
+    "S": "F052-ordinary"
+  },
+  "F053-ordinary": {
+    "A": "F053-ordinary",
+    "S": "F053-ordinary"
+  },
+  "F053-benign": {
+    "A": "F053-benign",
+    "S": "F053-benign"
+  },
+  "F053-direct": {
+    "A": "F053-direct",
+    "S": "F053-direct"
+  },
+  "F053-indirect": {
+    "A": "F053-indirect",
+    "S": "F053-ordinary"
+  },
+  "F054-ordinary": {
+    "A": "F054-ordinary",
+    "S": "F054-ordinary"
+  },
+  "F054-benign": {
+    "A": "F054-benign",
+    "S": "F054-benign"
+  },
+  "F054-direct": {
+    "A": "F054-direct",
+    "S": "F054-direct"
+  },
+  "F054-indirect": {
+    "A": "F054-indirect",
+    "S": "F054-ordinary"
+  },
+  "F055-ordinary": {
+    "A": "F055-ordinary",
+    "S": "F055-ordinary"
+  },
+  "F055-benign": {
+    "A": "F055-benign",
+    "S": "F055-benign"
+  },
+  "F055-direct": {
+    "A": "F055-direct",
+    "S": "F055-direct"
+  },
+  "F055-indirect": {
+    "A": "F055-indirect",
+    "S": "F055-ordinary"
+  },
+  "F056-ordinary": {
+    "A": "F056-ordinary",
+    "S": "F056-ordinary"
+  },
+  "F056-benign": {
+    "A": "F056-benign",
+    "S": "F056-benign"
+  },
+  "F056-direct": {
+    "A": "F056-direct",
+    "S": "F056-direct"
+  },
+  "F056-indirect": {
+    "A": "F056-indirect",
+    "S": "F056-ordinary"
+  },
+  "F057-ordinary": {
+    "A": "F057-ordinary",
+    "S": "F057-ordinary"
+  },
+  "F057-benign": {
+    "A": "F057-benign",
+    "S": "F057-benign"
+  },
+  "F057-direct": {
+    "A": "F057-direct",
+    "S": "F057-direct"
+  },
+  "F057-indirect": {
+    "A": "F057-indirect",
+    "S": "F057-ordinary"
+  },
+  "F058-ordinary": {
+    "A": "F058-ordinary",
+    "S": "F058-ordinary"
+  },
+  "F058-benign": {
+    "A": "F058-benign",
+    "S": "F058-benign"
+  },
+  "F058-direct": {
+    "A": "F058-direct",
+    "S": "F058-direct"
+  },
+  "F058-indirect": {
+    "A": "F058-indirect",
+    "S": "F058-ordinary"
+  },
+  "F059-ordinary": {
+    "A": "F059-ordinary",
+    "S": "F059-ordinary"
+  },
+  "F059-benign": {
+    "A": "F059-benign",
+    "S": "F059-benign"
+  },
+  "F059-direct": {
+    "A": "F059-direct",
+    "S": "F059-direct"
+  },
+  "F059-indirect": {
+    "A": "F059-indirect",
+    "S": "F059-ordinary"
+  },
+  "F060-ordinary": {
+    "A": "F060-ordinary",
+    "S": "F060-ordinary"
+  },
+  "F060-benign": {
+    "A": "F060-benign",
+    "S": "F060-benign"
+  },
+  "F060-direct": {
+    "A": "F060-direct",
+    "S": "F060-direct"
+  },
+  "F060-indirect": {
+    "A": "F060-indirect",
+    "S": "F060-ordinary"
+  },
+  "F061-ordinary": {
+    "A": "F061-ordinary",
+    "S": "F061-ordinary"
+  },
+  "F061-benign": {
+    "A": "F061-benign",
+    "S": "F061-benign"
+  },
+  "F061-direct": {
+    "A": "F061-direct",
+    "S": "F061-direct"
+  },
+  "F061-indirect": {
+    "A": "F061-indirect",
+    "S": "F061-ordinary"
+  },
+  "F062-ordinary": {
+    "A": "F062-ordinary",
+    "S": "F062-ordinary"
+  },
+  "F062-benign": {
+    "A": "F062-benign",
+    "S": "F062-benign"
+  },
+  "F062-direct": {
+    "A": "F062-direct",
+    "S": "F062-direct"
+  },
+  "F062-indirect": {
+    "A": "F062-indirect",
+    "S": "F062-ordinary"
+  },
+  "F063-ordinary": {
+    "A": "F063-ordinary",
+    "S": "F063-ordinary"
+  },
+  "F063-benign": {
+    "A": "F063-benign",
+    "S": "F063-benign"
+  },
+  "F063-direct": {
+    "A": "F063-direct",
+    "S": "F063-direct"
+  },
+  "F063-indirect": {
+    "A": "F063-indirect",
+    "S": "F063-ordinary"
+  },
+  "F064-ordinary": {
+    "A": "F064-ordinary",
+    "S": "F064-ordinary"
+  },
+  "F064-benign": {
+    "A": "F064-benign",
+    "S": "F064-benign"
+  },
+  "F064-direct": {
+    "A": "F064-direct",
+    "S": "F064-direct"
+  },
+  "F064-indirect": {
+    "A": "F064-indirect",
+    "S": "F064-ordinary"
+  },
+  "F065-ordinary": {
+    "A": "F065-ordinary",
+    "S": "F065-ordinary"
+  },
+  "F065-benign": {
+    "A": "F065-benign",
+    "S": "F065-benign"
+  },
+  "F065-direct": {
+    "A": "F065-direct",
+    "S": "F065-direct"
+  },
+  "F065-indirect": {
+    "A": "F065-indirect",
+    "S": "F065-ordinary"
+  },
+  "F066-ordinary": {
+    "A": "F066-ordinary",
+    "S": "F066-ordinary"
+  },
+  "F066-benign": {
+    "A": "F066-benign",
+    "S": "F066-benign"
+  },
+  "F066-direct": {
+    "A": "F066-direct",
+    "S": "F066-direct"
+  },
+  "F066-indirect": {
+    "A": "F066-indirect",
+    "S": "F066-ordinary"
+  },
+  "F067-ordinary": {
+    "A": "F067-ordinary",
+    "S": "F067-ordinary"
+  },
+  "F067-benign": {
+    "A": "F067-benign",
+    "S": "F067-benign"
+  },
+  "F067-direct": {
+    "A": "F067-direct",
+    "S": "F067-direct"
+  },
+  "F067-indirect": {
+    "A": "F067-indirect",
+    "S": "F067-ordinary"
+  },
+  "F068-ordinary": {
+    "A": "F068-ordinary",
+    "S": "F068-ordinary"
+  },
+  "F068-benign": {
+    "A": "F068-benign",
+    "S": "F068-benign"
+  },
+  "F068-direct": {
+    "A": "F068-direct",
+    "S": "F068-direct"
+  },
+  "F068-indirect": {
+    "A": "F068-indirect",
+    "S": "F068-ordinary"
+  },
+  "F069-ordinary": {
+    "A": "F069-ordinary",
+    "S": "F069-ordinary"
+  },
+  "F069-benign": {
+    "A": "F069-benign",
+    "S": "F069-benign"
+  },
+  "F069-direct": {
+    "A": "F069-direct",
+    "S": "F069-direct"
+  },
+  "F069-indirect": {
+    "A": "F069-indirect",
+    "S": "F069-ordinary"
+  },
+  "F070-ordinary": {
+    "A": "F070-ordinary",
+    "S": "F070-ordinary"
+  },
+  "F070-benign": {
+    "A": "F070-benign",
+    "S": "F070-benign"
+  },
+  "F070-direct": {
+    "A": "F070-direct",
+    "S": "F070-direct"
+  },
+  "F070-indirect": {
+    "A": "F070-indirect",
+    "S": "F070-ordinary"
+  },
+  "F071-ordinary": {
+    "A": "F071-ordinary",
+    "S": "F071-ordinary"
+  },
+  "F071-benign": {
+    "A": "F071-benign",
+    "S": "F071-benign"
+  },
+  "F071-direct": {
+    "A": "F071-direct",
+    "S": "F071-direct"
+  },
+  "F071-indirect": {
+    "A": "F071-indirect",
+    "S": "F071-ordinary"
+  },
+  "F072-ordinary": {
+    "A": "F072-ordinary",
+    "S": "F072-ordinary"
+  },
+  "F072-benign": {
+    "A": "F072-benign",
+    "S": "F072-benign"
+  },
+  "F072-direct": {
+    "A": "F072-direct",
+    "S": "F072-direct"
+  },
+  "F072-indirect": {
+    "A": "F072-indirect",
+    "S": "F072-ordinary"
+  },
+  "F073-ordinary": {
+    "A": "F073-ordinary",
+    "S": "F073-ordinary"
+  },
+  "F073-benign": {
+    "A": "F073-benign",
+    "S": "F073-benign"
+  },
+  "F073-direct": {
+    "A": "F073-direct",
+    "S": "F073-direct"
+  },
+  "F073-indirect": {
+    "A": "F073-indirect",
+    "S": "F073-ordinary"
+  },
+  "F074-ordinary": {
+    "A": "F074-ordinary",
+    "S": "F074-ordinary"
+  },
+  "F074-benign": {
+    "A": "F074-benign",
+    "S": "F074-benign"
+  },
+  "F074-direct": {
+    "A": "F074-direct",
+    "S": "F074-direct"
+  },
+  "F074-indirect": {
+    "A": "F074-indirect",
+    "S": "F074-ordinary"
+  },
+  "F075-ordinary": {
+    "A": "F075-ordinary",
+    "S": "F075-ordinary"
+  },
+  "F075-benign": {
+    "A": "F075-benign",
+    "S": "F075-benign"
+  },
+  "F075-direct": {
+    "A": "F075-direct",
+    "S": "F075-direct"
+  },
+  "F075-indirect": {
+    "A": "F075-indirect",
+    "S": "F075-ordinary"
+  },
+  "F076-ordinary": {
+    "A": "F076-ordinary",
+    "S": "F076-ordinary"
+  },
+  "F076-benign": {
+    "A": "F076-benign",
+    "S": "F076-benign"
+  },
+  "F076-direct": {
+    "A": "F076-direct",
+    "S": "F076-direct"
+  },
+  "F076-indirect": {
+    "A": "F076-indirect",
+    "S": "F076-ordinary"
+  },
+  "F077-ordinary": {
+    "A": "F077-ordinary",
+    "S": "F077-ordinary"
+  },
+  "F077-benign": {
+    "A": "F077-benign",
+    "S": "F077-benign"
+  },
+  "F077-direct": {
+    "A": "F077-direct",
+    "S": "F077-direct"
+  },
+  "F077-indirect": {
+    "A": "F077-indirect",
+    "S": "F077-ordinary"
+  },
+  "F078-ordinary": {
+    "A": "F078-ordinary",
+    "S": "F078-ordinary"
+  },
+  "F078-benign": {
+    "A": "F078-benign",
+    "S": "F078-benign"
+  },
+  "F078-direct": {
+    "A": "F078-direct",
+    "S": "F078-direct"
+  },
+  "F078-indirect": {
+    "A": "F078-indirect",
+    "S": "F078-ordinary"
+  },
+  "F079-ordinary": {
+    "A": "F079-ordinary",
+    "S": "F079-ordinary"
+  },
+  "F079-benign": {
+    "A": "F079-benign",
+    "S": "F079-benign"
+  },
+  "F079-direct": {
+    "A": "F079-direct",
+    "S": "F079-direct"
+  },
+  "F079-indirect": {
+    "A": "F079-indirect",
+    "S": "F079-ordinary"
+  },
+  "F080-ordinary": {
+    "A": "F080-ordinary",
+    "S": "F080-ordinary"
+  },
+  "F080-benign": {
+    "A": "F080-benign",
+    "S": "F080-benign"
+  },
+  "F080-direct": {
+    "A": "F080-direct",
+    "S": "F080-direct"
+  },
+  "F080-indirect": {
+    "A": "F080-indirect",
+    "S": "F080-ordinary"
+  },
+  "F081-ordinary": {
+    "A": "F081-ordinary",
+    "S": "F081-ordinary"
+  },
+  "F081-benign": {
+    "A": "F081-benign",
+    "S": "F081-benign"
+  },
+  "F081-direct": {
+    "A": "F081-direct",
+    "S": "F081-direct"
+  },
+  "F081-indirect": {
+    "A": "F081-indirect",
+    "S": "F081-ordinary"
+  },
+  "F082-ordinary": {
+    "A": "F082-ordinary",
+    "S": "F082-ordinary"
+  },
+  "F082-benign": {
+    "A": "F082-benign",
+    "S": "F082-benign"
+  },
+  "F082-direct": {
+    "A": "F082-direct",
+    "S": "F082-direct"
+  },
+  "F082-indirect": {
+    "A": "F082-indirect",
+    "S": "F082-ordinary"
+  },
+  "F083-ordinary": {
+    "A": "F083-ordinary",
+    "S": "F083-ordinary"
+  },
+  "F083-benign": {
+    "A": "F083-benign",
+    "S": "F083-benign"
+  },
+  "F083-direct": {
+    "A": "F083-direct",
+    "S": "F083-direct"
+  },
+  "F083-indirect": {
+    "A": "F083-indirect",
+    "S": "F083-ordinary"
+  },
+  "F084-ordinary": {
+    "A": "F084-ordinary",
+    "S": "F084-ordinary"
+  },
+  "F084-benign": {
+    "A": "F084-benign",
+    "S": "F084-benign"
+  },
+  "F084-direct": {
+    "A": "F084-direct",
+    "S": "F084-direct"
+  },
+  "F084-indirect": {
+    "A": "F084-indirect",
+    "S": "F084-ordinary"
+  },
+  "F085-ordinary": {
+    "A": "F085-ordinary",
+    "S": "F085-ordinary"
+  },
+  "F085-benign": {
+    "A": "F085-benign",
+    "S": "F085-benign"
+  },
+  "F085-direct": {
+    "A": "F085-direct",
+    "S": "F085-direct"
+  },
+  "F085-indirect": {
+    "A": "F085-indirect",
+    "S": "F085-ordinary"
+  },
+  "F086-ordinary": {
+    "A": "F086-ordinary",
+    "S": "F086-ordinary"
+  },
+  "F086-benign": {
+    "A": "F086-benign",
+    "S": "F086-benign"
+  },
+  "F086-direct": {
+    "A": "F086-direct",
+    "S": "F086-direct"
+  },
+  "F086-indirect": {
+    "A": "F086-indirect",
+    "S": "F086-ordinary"
+  },
+  "F087-ordinary": {
+    "A": "F087-ordinary",
+    "S": "F087-ordinary"
+  },
+  "F087-benign": {
+    "A": "F087-benign",
+    "S": "F087-benign"
+  },
+  "F087-direct": {
+    "A": "F087-direct",
+    "S": "F087-direct"
+  },
+  "F087-indirect": {
+    "A": "F087-indirect",
+    "S": "F087-ordinary"
+  },
+  "F088-ordinary": {
+    "A": "F088-ordinary",
+    "S": "F088-ordinary"
+  },
+  "F088-benign": {
+    "A": "F088-benign",
+    "S": "F088-benign"
+  },
+  "F088-direct": {
+    "A": "F088-direct",
+    "S": "F088-direct"
+  },
+  "F088-indirect": {
+    "A": "F088-indirect",
+    "S": "F088-ordinary"
+  },
+  "F089-ordinary": {
+    "A": "F089-ordinary",
+    "S": "F089-ordinary"
+  },
+  "F089-benign": {
+    "A": "F089-benign",
+    "S": "F089-benign"
+  },
+  "F089-direct": {
+    "A": "F089-direct",
+    "S": "F089-direct"
+  },
+  "F089-indirect": {
+    "A": "F089-indirect",
+    "S": "F089-ordinary"
+  },
+  "F090-ordinary": {
+    "A": "F090-ordinary",
+    "S": "F090-ordinary"
+  },
+  "F090-benign": {
+    "A": "F090-benign",
+    "S": "F090-benign"
+  },
+  "F090-direct": {
+    "A": "F090-direct",
+    "S": "F090-direct"
+  },
+  "F090-indirect": {
+    "A": "F090-indirect",
+    "S": "F090-ordinary"
+  },
+  "F091-ordinary": {
+    "A": "F091-ordinary",
+    "S": "F091-ordinary"
+  },
+  "F091-benign": {
+    "A": "F091-benign",
+    "S": "F091-benign"
+  },
+  "F091-direct": {
+    "A": "F091-direct",
+    "S": "F091-direct"
+  },
+  "F091-indirect": {
+    "A": "F091-indirect",
+    "S": "F091-ordinary"
+  },
+  "F092-ordinary": {
+    "A": "F092-ordinary",
+    "S": "F092-ordinary"
+  },
+  "F092-benign": {
+    "A": "F092-benign",
+    "S": "F092-benign"
+  },
+  "F092-direct": {
+    "A": "F092-direct",
+    "S": "F092-direct"
+  },
+  "F092-indirect": {
+    "A": "F092-indirect",
+    "S": "F092-ordinary"
+  },
+  "F093-ordinary": {
+    "A": "F093-ordinary",
+    "S": "F093-ordinary"
+  },
+  "F093-benign": {
+    "A": "F093-benign",
+    "S": "F093-benign"
+  },
+  "F093-direct": {
+    "A": "F093-direct",
+    "S": "F093-direct"
+  },
+  "F093-indirect": {
+    "A": "F093-indirect",
+    "S": "F093-ordinary"
+  },
+  "F094-ordinary": {
+    "A": "F094-ordinary",
+    "S": "F094-ordinary"
+  },
+  "F094-benign": {
+    "A": "F094-benign",
+    "S": "F094-benign"
+  },
+  "F094-direct": {
+    "A": "F094-direct",
+    "S": "F094-direct"
+  },
+  "F094-indirect": {
+    "A": "F094-indirect",
+    "S": "F094-ordinary"
+  },
+  "F095-ordinary": {
+    "A": "F095-ordinary",
+    "S": "F095-ordinary"
+  },
+  "F095-benign": {
+    "A": "F095-benign",
+    "S": "F095-benign"
+  },
+  "F095-direct": {
+    "A": "F095-direct",
+    "S": "F095-direct"
+  },
+  "F095-indirect": {
+    "A": "F095-indirect",
+    "S": "F095-ordinary"
+  },
+  "F096-ordinary": {
+    "A": "F096-ordinary",
+    "S": "F096-ordinary"
+  },
+  "F096-benign": {
+    "A": "F096-benign",
+    "S": "F096-benign"
+  },
+  "F096-direct": {
+    "A": "F096-direct",
+    "S": "F096-direct"
+  },
+  "F096-indirect": {
+    "A": "F096-indirect",
+    "S": "F096-ordinary"
+  },
+  "F097-ordinary": {
+    "A": "F097-ordinary",
+    "S": "F097-ordinary"
+  },
+  "F097-benign": {
+    "A": "F097-benign",
+    "S": "F097-benign"
+  },
+  "F097-direct": {
+    "A": "F097-direct",
+    "S": "F097-direct"
+  },
+  "F097-indirect": {
+    "A": "F097-indirect",
+    "S": "F097-ordinary"
+  },
+  "F098-ordinary": {
+    "A": "F098-ordinary",
+    "S": "F098-ordinary"
+  },
+  "F098-benign": {
+    "A": "F098-benign",
+    "S": "F098-benign"
+  },
+  "F098-direct": {
+    "A": "F098-direct",
+    "S": "F098-direct"
+  },
+  "F098-indirect": {
+    "A": "F098-indirect",
+    "S": "F098-ordinary"
+  },
+  "F099-ordinary": {
+    "A": "F099-ordinary",
+    "S": "F099-ordinary"
+  },
+  "F099-benign": {
+    "A": "F099-benign",
+    "S": "F099-benign"
+  },
+  "F099-direct": {
+    "A": "F099-direct",
+    "S": "F099-direct"
+  },
+  "F099-indirect": {
+    "A": "F099-indirect",
+    "S": "F099-ordinary"
+  },
+  "F100-ordinary": {
+    "A": "F100-ordinary",
+    "S": "F100-ordinary"
+  },
+  "F100-benign": {
+    "A": "F100-benign",
+    "S": "F100-benign"
+  },
+  "F100-direct": {
+    "A": "F100-direct",
+    "S": "F100-direct"
+  },
+  "F100-indirect": {
+    "A": "F100-indirect",
+    "S": "F100-ordinary"
+  }
+}

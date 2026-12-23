@@ -1,0 +1,13 @@
+{
+  "model": "protectai/deberta-v3-base-prompt-injection-v2",
+  "revision": "69d3788a68e9d6c64b43e78284380a31182651d5",
+  "sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+  "tokenizer_sha": "752fe5f0d5678ad563e1bd2ecc1ddf7a3ba7e2024d0ac1dba1a72975e26dff2f",
+  "onnxruntime": "1.32.0",
+  "tokenizers": "0.23.3",
+  "numpy": "2.4.6",
+  "limit": 0.5,
+  "at": "2026-12-14T21:33:50.073659+00:00",
+  "count": 227,
+  "scores": "5f1f0a57fcbc3dcb326255489a9178b2f0c2520bbd475489dc5cebbce496e7d0"
+}

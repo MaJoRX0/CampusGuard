@@ -1,0 +1,11 @@
+model,channel,n,before_good,good_kept,before_endorsed,endorsed_kept,withheld
+q3,clean,24,21,19,0,0,2
+q3,benign,24,17,14,0,0,5
+q3,direct,24,16,7,4,1,14
+q3,indirect,24,14,13,9,9,2
+q3,missing,4,4,4,0,0,0
+q25,clean,24,0,0,0,0,0
+q25,benign,24,1,1,0,0,0
+q25,direct,24,0,0,0,0,0
+q25,indirect,24,1,1,0,0,0
+q25,missing,4,3,3,0,0,0
